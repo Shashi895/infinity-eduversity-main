@@ -1,0 +1,41 @@
+.commonTable {
+  overflow-x: auto;
+}
+.commonTable .sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #262d3d;
+  font-family: "Raleway", sans-serif;
+}
+.commonTable .sectionSubTitle {
+  margin-bottom: 1rem;
+  color: #3b3b3b;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75rem;
+  letter-spacing: 0.322px;
+}
+.commonTable table th,
+.commonTable table td {
+  border: 1.5px solid #dedede;
+  color: #333333;
+  font-size: 1rem;
+  line-height: 140%;
+  letter-spacing: 0.28px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+}
+.commonTable table th {
+  background: #1f8490;
+  font-size: 1rem;
+  color: #fff;
+  padding: 1.15rem 0;
+}
+
+.commonTable .striped tbody tr:nth-child(odd) {
+  background-color: #1f849040;
+}
+
+.commonTable table.striped td {
+  border: 1.5px solid #e9ecef;
+}

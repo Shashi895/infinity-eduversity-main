@@ -1,0 +1,29 @@
+.newsletterSection {
+  background: #279c8220;
+  border-radius: 5px;
+  padding: 3rem 2rem;
+  column-gap: 2rem;
+  position: relative;
+}
+
+.newsletterSection img {
+  position: absolute;
+  right: 2rem;
+  bottom: 0;
+}
+
+@media only screen and (max-width: 568px) {
+  .newsletterSection {
+    padding: 1.2rem 1rem;
+    column-gap: 2rem;
+    position: relative;
+  }
+  .newsletterSection h3 {
+    font-size: 1.6rem !important;
+    text-align: left;
+  }
+
+  .newsletterSection img {
+    display: none;
+  }
+}

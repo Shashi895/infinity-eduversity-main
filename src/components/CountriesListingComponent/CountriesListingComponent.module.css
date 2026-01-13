@@ -1,0 +1,21 @@
+/* .countriesWrapper {
+  gap: 1.5rem;
+} */
+.countriesWrapper .countriesCard {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.countriesWrapper .countriesCard img {
+  width: 100%;
+  aspect-ratio: 1;
+  max-width: 192px;
+  border-radius: 50%;
+}
+
+.countriesWrapper .countriesCard a {
+  color: #1f8490;
+  font-size: 0.75rem;
+  font-weight: 400 !important;
+}

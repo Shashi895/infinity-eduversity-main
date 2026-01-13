@@ -1,0 +1,29 @@
+.description h2 {
+  font-size: 2rem;
+  margin-top: 1.25rem;
+}
+.description h2:first-child {
+  margin-top: 0;
+}
+.description p {
+  margin-bottom: 0.75rem;
+  line-height: 150%;
+}
+
+.collegeDescription {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.collegeDescription * {
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .description h2 {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+  }
+}
